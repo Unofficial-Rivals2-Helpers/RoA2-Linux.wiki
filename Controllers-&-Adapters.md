@@ -4,12 +4,18 @@ This page will detail Linux Compatibility with Certain Controllers / Adapters:
 - 8Bitdo Ultimate 2 2.4 Ghz
 - 8Bitdo Ultimate 2.4 Ghz
 - Xbox 360 Controller
+- Nintendo Pro Controller*
+
+* The Nintendo Pro Controller requires Steam Input to be enabled.
 
 ## Adapters tested on Linux System with RoA2 Compatibility:
 - Mayflash (Set in PC Mode)
 - Input Integrity (Set in XInput Mode)
 
 Is is important to note that when the controllers are put into XInput mode, the buttons will show up as Xbox buttons rather than GCC buttons. The different "mapping" of the buttons (Mapping is in quotations because the buttons are not the concern to my knowledge); however, should not affect performing moves (specials, normal attack, jump, shield, etc.)
+
+## Controller input latency
+If one is not using a nintendo pro controller, disabling steam input will remove that input latency.
 
 ## Why do i need to set my adapter to XInput/PC Mode for my GCC? 
 RoA2 does not have built-in libusb support and as a result, adapters will not detect GCC in WiiU Mode. Windows has it's generic USB drivers that only does work on windows; therefore, requiring XInput to be used.

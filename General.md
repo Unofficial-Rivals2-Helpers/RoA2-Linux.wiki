@@ -20,5 +20,6 @@ Default Linux Equivalent Location:
 
 ## Steam Deck Users:
 The Steam Deck terminal can be accessed by putting your Steam Deck into Desktop Mode. Once it desktop mode, the device will behave as a normal PC.
+Check out more information on how to optimize the game on your deck [here](../Optimizations#steam-deck)
 
 

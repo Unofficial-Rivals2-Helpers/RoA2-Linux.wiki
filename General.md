@@ -15,9 +15,10 @@ Default Linux Equivalent Location:
 Default Windows Location:
 `C:\Users\[USER]\AppData\Local\Rivals2\Saved`
 
-### Steam Deck Users:
-The Steam Deck terminal can be accessed by putting your Steam Deck into Desktop Mode. Once it desktop mode, the device will behave as a normal PC.
-
 Default Linux Equivalent Location:
 `~/.steam/steam/steamapps/compatdata/2217000/pfx/drive_c/users/steamuser/AppData/Local/Rivals2/Saved`
+
+## Steam Deck Users:
+The Steam Deck terminal can be accessed by putting your Steam Deck into Desktop Mode. Once it desktop mode, the device will behave as a normal PC.
+
 

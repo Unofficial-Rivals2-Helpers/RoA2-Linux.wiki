@@ -19,7 +19,16 @@ Default Linux Equivalent Location:
 `~/.steam/steam/steamapps/compatdata/2217000/pfx/drive_c/users/steamuser/AppData/Local/Rivals2/Saved`
 
 ## Steam Deck Users:
-The Steam Deck terminal can be accessed by putting your Steam Deck into Desktop Mode. Once it desktop mode, the device will behave as a normal PC.
+The Steam Deck terminal can be accessed by putting your Steam Deck into Desktop Mode. 
+
+> Desktop Mode
+> To access Desktop Mode, go to Steam > Power > Switch to Desktop. You can navigate the desktop by using the right Trackpad to move the mouse, > R2 to left-click, and L2 to right-click.
+
+> While in Desktop Mode, Steam Deck functions like a normal PC - you can browse the internet, download and install applications, and run programs outside of Steam. Please note that Desktop Mode is still part of SteamOS, so you'll need to make sure that anything you're trying to use supports the Arch Linux distribution.
+
+Source: https://help.steampowered.com/en/faqs/view/69E3-14AF-9764-4C28
+
+Once it desktop mode, the device will behave as a normal PC.
 
 Check out more information on how to optimize the game on your deck [here](../Optimizations#steam-deck)
 

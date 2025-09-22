@@ -44,8 +44,8 @@ Due to the lack of a strong CPU/GPU on the Steam Deck, it is possible to play th
 After following these steps, your game will look like [this](https://www.youtube.com/watch?v=ty253O2D6_Y).
 
 Prerequisites:
-- [Shader Pre-caching](##shader-pre-caching)
-- [Steam Launch Options](##steam-launch-options)
+- [Shader Pre-caching](#shader-pre-caching)
+- [Steam Launch Options](#steam-launch-options)
 - Add `-high -dx12 -UseAllAvailableCores` to your steam settings.
 
 Download the optimization scripts from [here](https://github.com/WK-Kz/RoA2-Optimization-Scripts/tree/main), and run `./roa2_config_setup.sh 2`. 

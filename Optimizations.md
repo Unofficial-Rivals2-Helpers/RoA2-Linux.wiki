@@ -34,4 +34,20 @@ Example of placing in Launch Options: `-high -dx12 -UseAllAvailableCores`
 - `-high` sets the priority of the game as high
 - `-dx12` sets the game to utilize DX12
 - `-UseAllAvailableCores` sets the game to utilize all available cores on system.
-- `__NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia %command%` forces the GPU to be utilized.
+- **NVIDIA GPU SPECIFIC** `__NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia %command%` forces the GPU to be utilized.
+
+## NVIDIA GPU on Linux
+Highly suggest to use the proprietary NVIDIA GPU Drivers 
+
+## Steam Deck
+Due to the lack of a strong CPU/GPU on the Steam Deck, it is possible to play the RoA2 on the device; however, some extra steps are necessary.
+After following these steps, your game will look like [this](https://www.youtube.com/watch?v=ty253O2D6_Y).
+
+Prerequisites:
+- [Shader Pre-caching](##Shader-Pre-caching)
+- [Steam Launch Options](##Steam-Launch-Options)
+- Add `-high -dx12 -UseAllAvailableCores` to your steam settings.
+
+Download the optimization scripts from [here](https://github.com/WK-Kz/RoA2-Optimization-Scripts/tree/main), and run `./roa2_config_setup.sh 2`. 
+
+Please look at the [README.md](https://github.com/WK-Kz/RoA2-Optimization-Scripts/blob/main/README.md), on instructions on how to use this tool.

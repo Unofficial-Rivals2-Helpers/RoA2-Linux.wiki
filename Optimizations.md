@@ -51,7 +51,10 @@ Prerequisites:
 In-Game Settings:
 - Resolution: 1280x720
 - VSync: Off/On (On may introduce some lag)
-- Everything else Lowest.
+- Gameplay FPS: 60
+- Menu FPS: 60
+- Window Mode: Full Screen
+- Everything else Lowest/Disabled.
 
 Download the optimization scripts from [here](https://github.com/WK-Kz/RoA2-Optimization-Scripts/releases), and run `./roa2_config_setup.sh 2`. 
 

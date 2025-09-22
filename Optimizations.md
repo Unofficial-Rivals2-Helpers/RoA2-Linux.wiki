@@ -48,6 +48,11 @@ Prerequisites:
 - [Steam Launch Options](#steam-launch-options)
 - Add `-high -dx12 -UseAllAvailableCores` to your steam settings.
 
+In-Game Settings:
+- Resolution: 1280x720
+- VSync: Off/On (On may introduce some lag)
+- Everything else Lowest.
+
 Download the optimization scripts from [here](https://github.com/WK-Kz/RoA2-Optimization-Scripts/releases), and run `./roa2_config_setup.sh 2`. 
 
 Please look at the [README.md](https://github.com/WK-Kz/RoA2-Optimization-Scripts/blob/main/README.md), on instructions on how to use this tool.

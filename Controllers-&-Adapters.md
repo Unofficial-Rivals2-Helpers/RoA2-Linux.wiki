@@ -24,6 +24,7 @@ RoA2 does not have built-in libusb support and as a result, adapters will not de
 That being said, there has been talks about stick sensitivities/deadzones not being the same between Linux & Windows; however, I (Wk-Kz) have not seen any legitimate proof of that and only talks. I may be completely incorrect on this; however, there has been no proper testing (to my knowledge) that shows that there is a huge difference between the two.
 
 Aether Studios is aware of this and has stated publicly during a dev stream that they are working towards providing a solution via SDL.
+
 Source: https://www.youtube.com/watch?t=4353&v=gsZEsk2z-n8&feature=youtu.be
 
 ### Stick Sensitivities/Deadzones
